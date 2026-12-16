@@ -1,0 +1,201 @@
+/* Wikipedia.de clone — shared stylesheet */
+
+:root {
+  --wiki-link: #3366cc;
+  --wiki-link-visited: #795cb2;
+  --wiki-border: #a2a9b1;
+  --wiki-bg: #fff;
+  --wiki-body-bg: #f8f9fa;
+  --wiki-heading-border: #a2a9b1;
+  --wiki-sidebar-bg: #f8f9fa;
+}
+
+* { box-sizing: border-box; }
+
+html { font-size: 100%; }
+
+body {
+  margin: 0;
+  background: var(--wiki-body-bg);
+  color: #202122;
+  font-family: sans-serif;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+a { color: var(--wiki-link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:visited { color: var(--wiki-link-visited); }
+
+/* ---- Top bar ---- */
+.topbar {
+  background: var(--wiki-bg);
+  border-bottom: 1px solid var(--wiki-border);
+  padding: 0.6rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.topbar .logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #202122;
+}
+.topbar .logo span.globe { font-size: 1.6rem; }
+.topbar .logo small {
+  display: block;
+  font-weight: normal;
+  font-size: 0.7rem;
+  color: #54595d;
+  letter-spacing: 0.08em;
+}
+.topbar .actions { margin-left: auto; display: flex; gap: 0.75rem; flex-wrap: wrap; }
+.topbar .actions a {
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--wiki-border);
+  border-radius: 2px;
+  background: var(--wiki-body-bg);
+  color: #202122;
+  font-size: 0.8rem;
+}
+.topbar .actions a.primary {
+  background: #3366cc;
+  color: #fff;
+  border-color: #3366cc;
+  font-weight: bold;
+}
+.topbar .actions a:hover { text-decoration: none; filter: brightness(0.96); }
+
+/* ---- Layout ---- */
+.container {
+  max-width: 1000px;
+  margin: 1rem auto;
+  padding: 0 1rem;
+}
+.content {
+  background: var(--wiki-bg);
+  border: 1px solid var(--wiki-border);
+  padding: 1.25rem 1.75rem 2rem;
+}
+
+/* ---- Article typography ---- */
+h1.firstHeading {
+  font-family: 'Linux Libertine', Georgia, Times, serif;
+  font-weight: normal;
+  font-size: 1.8rem;
+  margin: 0 0 0.2rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid var(--wiki-heading-border);
+}
+.subtitle {
+  color: #54595d;
+  font-size: 0.78rem;
+  margin: 0 0 1rem;
+}
+.orig-link {
+  font-size: 0.82rem;
+  margin: -0.5rem 0 1.1rem;
+  padding: 0.4rem 0.6rem;
+  background: #eaf3ff;
+  border-left: 3px solid #3366cc;
+}h2 {
+  font-family: 'Linux Libertine', Georgia, Times, serif;
+  font-weight: normal;
+  font-size: 1.4rem;
+  margin: 1.5rem 0 0.4rem;
+  padding-bottom: 0.2rem;
+  border-bottom: 1px solid var(--wiki-heading-border);
+}
+h3 { font-size: 1.1rem; margin: 1.1rem 0 0.3rem; }
+h4 { font-size: 0.95rem; margin: 0.9rem 0 0.3rem; }
+p { margin: 0.6rem 0; }
+ul, ol { margin: 0.6rem 0; padding-left: 1.6rem; }
+li { margin: 0.2rem 0; }
+
+/* ---- Infobox ---- */
+.infobox {
+  float: right;
+  clear: right;
+  width: 300px;
+  max-width: 100%;
+  margin: 0 0 1rem 1.25rem;
+  border: 1px solid var(--wiki-border);
+  background: var(--wiki-sidebar-bg);
+  font-size: 0.8rem;
+}
+.infobox .infobox-title {
+  background: #eaecf0;
+  font-weight: bold;
+  text-align: center;
+  padding: 0.4rem;
+  border-bottom: 1px solid var(--wiki-border);
+}
+.infobox table { width: 100%; border-collapse: collapse; }
+.infobox th, .infobox td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.3rem 0.5rem;
+  border-top: 1px solid #eaecf0;
+}
+.infobox th { width: 42%; }
+
+/* ---- Table of contents ---- */
+.toc {
+  display: inline-block;
+  min-width: 220px;
+  background: var(--wiki-sidebar-bg);
+  border: 1px solid var(--wiki-border);
+  padding: 0.5rem 1.25rem 0.75rem 0.75rem;
+  margin: 1rem 0;
+  font-size: 0.85rem;
+}
+.toc .toctitle { font-weight: bold; margin-bottom: 0.3rem; }
+.toc ol { counter-reset: item; list-style: none; padding-left: 0.5rem; }
+.toc ol ol { padding-left: 1.2rem; }
+.toc li { margin: 0.15rem 0; }
+
+/* ---- Random button hero (index) ---- */
+.hero {
+  text-align: center;
+  padding: 1rem 0 0.5rem;
+}
+.btn-random {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.7rem 1.4rem;
+  background: #3366cc;
+  color: #fff;
+  border-radius: 3px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: 1px solid #2a4b8d;
+}
+.btn-random:hover { text-decoration: none; background: #2a4b8d; }
+
+.article-grid {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+  columns: 2;
+  column-gap: 2rem;
+}
+.article-grid li { margin: 0.35rem 0; break-inside: avoid; }
+
+/* ---- Footer ---- */
+.footer {
+  max-width: 1000px;
+  margin: 1.5rem auto;
+  padding: 1rem;
+  color: #54595d;
+  font-size: 0.75rem;
+  border-top: 1px solid var(--wiki-border);
+}
+
+@media (max-width: 720px) {
+  .infobox { float: none; width: 100%; margin: 0 0 1rem; }
+  .article-grid { columns: 1; }
+}

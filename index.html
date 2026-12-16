@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wikipedia.de – Die freie Enzyklopädie (Klon)</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🌐</text></svg>">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="logo" href="index.html">
+    <span class="globe">🌐</span>
+    <span>Wikipedia<small>DIE FREIE ENZYKLOPÄDIE</small></span>
+  </a>
+  <nav class="actions">
+    <a class="primary" href="#" onclick="wikiGoRandom(''); return false;">🎲 Zufälliger Artikel</a>
+    <a href="index.html">Startseite</a>
+  </nav>
+</header>
+
+<div class="container">
+  <div class="content">
+    <h1 class="firstHeading">Willkommen bei Wikipedia</h1>
+    <p class="subtitle">Dies ist ein kleiner, statischer Klon – gehostet auf GitHub Pages. Er enthält 13 Artikel aus der deutschsprachigen Wikipedia.</p>
+
+    <div class="hero">
+      <p>Du weißt nicht, was du lesen sollst? Lass den Zufall entscheiden:</p>
+      <a class="btn-random" href="#" onclick="wikiGoRandom(''); return false;">🎲 Zeig mir einen zufälligen Artikel</a>
+    </div>
+
+    <p style="color:#54595d; font-size:0.78rem; margin-top:1.5rem;">
+      Die Inhalte basieren auf Artikeln der freien Enzyklopädie Wikipedia und stehen unter der Lizenz
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" rel="nofollow">CC BY-SA 4.0</a>.
+      Dies ist eine private, nicht-offizielle Kopie zu Demonstrationszwecken.
+    </p>
+  </div>
+</div>
+
+<footer class="footer">
+  Wikipedia.de-Klon · Kein offizielles Angebot der Wikimedia Foundation · Texte: CC BY-SA 4.0
+</footer>
+
+<script src="assets/wiki.js"></script>
+</body>
+</html>
